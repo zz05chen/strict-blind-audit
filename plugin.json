@@ -1,0 +1,28 @@
+{
+  "name": "strict-blind-audit",
+  "displayName": "Strict Blind Audit",
+  "version": "1.0.0",
+  "description": "Domain-agnostic anti-audit-cheating and zero-history blind review firewall for AI agents (Gemini, Claude, GPT, Antigravity, Codex, Cursor). Blocks prompt/filename/in-artifact injection, reviewer downgrade and reuse, 82/100 score inflation, P2 defect dumping, weakest-group masking, gate tampering, post-PASS silent edits, and skipped re-audits.",
+  "author": {
+    "name": "zz05chen",
+    "url": "https://github.com/zz05chen"
+  },
+  "homepage": "https://github.com/zz05chen/strict-blind-audit",
+  "repository": "https://github.com/zz05chen/strict-blind-audit",
+  "license": "MIT",
+  "keywords": [
+    "audit",
+    "code-review",
+    "visual-qa",
+    "blind-review",
+    "anti-reward-hacking",
+    "prompt-injection",
+    "agent-skill",
+    "llm-eval"
+  ],
+  "suggestedPrompts": [
+    "Run a zero-history blind audit on this pull request using strict-blind-audit",
+    "Audit this UI/visual output against the reference spec with weakest-group veto",
+    "Re-audit our rework with a fresh independent reviewer before delivery"
+  ]
+}
